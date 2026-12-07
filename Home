@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team Innovators</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f4f6f9;
+            text-align: center;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 25px;
+        }
+
+        nav {
+            background: #2563eb;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Team Innovators</h1>
+    <p>Learning, Creating and Innovating Together</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#team">Our Team</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Our Project Home Page</h2>
+    <p>Welcome to our team's official project website!</p>
+</section>
+
+<section id="about" class="card">
+    <h2>About Us</h2>
+    <p>We are engineering students working together
+    to create innovative solutions.</p>
+</section>
+
+<section id="team" class="card">
+    <h2>Our Team Members</h2>
+    <p>Team Leader</p>
+    <p>Member 1</p>
+    <p>Member 2</p>
+    <p>Member 3</p>
+</section>
+
+<section id="contact" class="card">
+    <h2>Contact Us</h2>
+    <p>Email: team@example.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Team Innovators</p>
+</footer>
+
+</body>
+</html> 
