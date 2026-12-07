@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Software</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            text-align: center;
+            padding: 40px 15px;
+        }
+        .container {
+            background: white;
+            max-width: 400px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #ccc;
+        }
+        input, button {
+            padding: 12px;
+            margin: 8px;
+            width: 85%;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        button {
+            background: #087cf0;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #005bbb;
+        }
+        #result {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>My First Software</h2>
+    <p>Enter your name below</p>
+
+    <input type="text" id="username" placeholder="Enter your name">
+
+    <button onclick="showMessage()">Submit</button>
+
+    <p id="result"></p>
+</div>
+
+<script>
+    function showMessage() {
+        let name = document.getElementById("username").value;
+
+        if (name.trim() === "") {
+            document.getElementById("result").innerText =
+                "Please enter your name!";
+        } else {
+            document.getElementById("result").innerText =
+                "Welcome, " + name + "!";
+        }
+    }
+</script>
+
+</body>
+</html>
